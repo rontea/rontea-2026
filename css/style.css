@@ -99,18 +99,17 @@ body {
 }
 
 .rt-hero-title {
-    font-size: 3rem;
+    font-size: clamp(3.25rem, 8vw, 4.5rem);
     line-height: 1;
     font-family: var(--font-serif);
     font-style: italic;
+    font-weight: 900;
     letter-spacing: -0.05em;
     text-transform: uppercase;
-    word-break: break-word;
-    overflow-wrap: break-word;
 }
-@media (min-width: 768px) { .rt-hero-title { font-size: 5.5rem; } }
-@media (min-width: 1024px) { .rt-hero-title { font-size: 5rem; } }
-@media (min-width: 1280px) { .rt-hero-title { font-size: 7rem; } }
+@media (min-width: 768px) { .rt-hero-title { font-size: 5rem; } }
+@media (min-width: 1024px) { .rt-hero-title { font-size: 4.5rem; } }
+@media (min-width: 1280px) { .rt-hero-title { font-size: 6rem; } }
 
 .text-stroke-white { -webkit-text-stroke: 1px rgba(255, 255, 255, 1); }
 .text-stroke-black { -webkit-text-stroke: 1px rgba(0, 0, 0, 1); }
