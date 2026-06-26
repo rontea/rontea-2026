@@ -15,6 +15,21 @@ document.addEventListener("DOMContentLoaded", () => {
     // Initialize Lucide Icons
     lucide.createIcons();
 
+    // Announcement Banner Logic
+    const announcementBanner = document.getElementById('announcement-banner');
+    const closeAnnouncementBtn = document.getElementById('close-announcement');
+
+    if (announcementBanner && closeAnnouncementBtn) {
+        closeAnnouncementBtn.addEventListener('click', () => {
+            announcementBanner.style.opacity = '0';
+            announcementBanner.style.height = '0';
+            announcementBanner.style.padding = '0';
+            setTimeout(() => {
+                announcementBanner.style.display = 'none';
+            }, 300);
+        });
+    }
+
     // Theme Logic
     let isDark = true;
     const themeBtn = document.getElementById('theme-toggle');
