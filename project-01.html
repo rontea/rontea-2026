@@ -68,7 +68,7 @@
           </h1>
           
           <p class="text-xl md:text-2xl font-light max-w-2xl leading-relaxed text-[#d4d4d8]" id="proj-description">
-            A local-first Digital Asset Management (DAM) system that combines asset organization with an AI-powered workspace for generating and managing multimedia content, including images, video, audio, chat interactions, and prompt-driven workflows. It is powered by Google and Pollinations.ai APIs and built using ChatGPT Codex and Gemini.
+            A local-first Digital Asset Management (DAM) system that combines asset organization with an AI workspace for images, video, audio, chat, and prompt-driven workflows. Connect cloud AI providers or use ComfyUI for image generation on your own hardware.
           </p>
         </div>
 
@@ -86,15 +86,15 @@
           
           <!-- Actions -->
           <div class="flex flex-wrap items-center gap-4">
-            <a href="https://github.com/rontea/AIMANA-Asparagus" target="_blank" class="px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2 transition-all action-btn-filled">
-              <i data-lucide="github" class="w-3.5 h-3.5"></i> Source Code
+            <a href="https://github.com/rontea/AIMANA-Asparagus/tree/beta" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2 transition-all action-btn-filled">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i> Beta Source Code
             </a>
             <button disabled class="px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2 transition-all action-btn-line opacity-50 cursor-not-allowed">
               <i data-lucide="play" class="w-3.5 h-3.5"></i> Video Demo
             </button>
-            <button disabled class="px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2 transition-all action-btn-line opacity-50 cursor-not-allowed">
-              <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Tutorial
-            </button>
+            <a href="https://github.com/rontea/AIMANA-Asparagus/blob/beta/docs/README.md" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2 transition-all action-btn-line">
+              <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Documentation
+            </a>
           </div>
 
           <!-- Metadata Right -->
@@ -124,7 +124,7 @@
                   AIMANA is a local-first creative operating system designed for creators, developers, researchers, and AI enthusiasts who generate, collect, remix, and manage AI-assisted media.
                 </p>
                 <p class="text-lg leading-relaxed text-[#d4d4d8]">
-                  It transforms prompts, conversations, references, and generated content into structured, reusable knowledge. Instead of treating AI outputs as disposable artifacts, AIMANA preserves context, provenance, revisions, relationships, and metadata so every asset remains discoverable and valuable over time.
+                  It brings prompts, conversations, references, and generated content together with context, revisions, relationships, and metadata to make creative work easier to find and reuse.
                 </p>
                 <p class="text-lg leading-relaxed text-[#d4d4d8]">
                   The long-term goal is to become a complete Digital Asset Management (DAM) platform where images, videos, audio, prompts, workflows, and conversations evolve from experimentation into an organized creative knowledge base.
@@ -170,7 +170,7 @@
 
                    <div class="space-y-3">
                      <h4 class="text-sm font-bold font-mono tracking-widest uppercase text-[#FF5F1F]">Asset Intelligence & Provenance</h4>
-                     <p class="text-sm leading-relaxed text-[#d4d4d8]">Every asset can maintain its complete creative history. Includes:</p>
+                     <p class="text-sm leading-relaxed text-[#d4d4d8]">Preserve useful context around creative work, including:</p>
                      <ul class="list-disc list-inside text-sm leading-relaxed text-[#d4d4d8] opacity-70">
                        <li>Rich manifests</li>
                        <li>Prompt tracking</li>
@@ -193,7 +193,14 @@
                        <li>Prompt experimentation</li>
                        <li>Reference-guided generation</li>
                        <li>Model-specific controls</li>
+                       <li>ComfyUI workflows for local or remote image generation</li>
                      </ul>
+                   </div>
+
+                   <div class="space-y-3 md:col-span-2">
+                     <h4 class="text-sm font-bold font-mono tracking-widest uppercase text-[#FF5F1F]">ComfyUI Image Generation</h4>
+                     <p class="text-sm leading-relaxed text-[#d4d4d8]">Connect a separately installed ComfyUI server, sync supported models or import a compatible workflow, and generate from the image Lab or Bulk Studio. Generated PNGs stream into AIMANA's Neural Archive with the workflow and generation settings. Qwen Image 2.1 also supports up to ten ordered reference images.</p>
+                     <p class="text-sm leading-relaxed"><a href="comfyui.html" class="text-[#FF5F1F] hover:underline">Explore the ComfyUI connection &rarr;</a> <span class="text-[#a1a1aa] mx-2">|</span> <a href="https://github.com/rontea/AIMANA-Asparagus/blob/beta/docs/comfyui.md" target="_blank" rel="noopener noreferrer" class="text-[#FF5F1F] hover:underline">Setup guide &rarr;</a></p>
                    </div>
 
                    <div class="space-y-3">
@@ -316,7 +323,7 @@
                        </tr>
                        <tr>
                          <td class="px-4 py-3 font-mono font-bold text-white">AI Providers</td>
-                         <td class="px-4 py-3">Google, Pollinations.ai, AirForce Registry</td>
+                         <td class="px-4 py-3">Google, Pollinations.ai, NVIDIA, AirForce, ComfyUI</td>
                        </tr>
                        <tr>
                          <td class="px-4 py-3 font-mono font-bold text-white">Runtime Data</td>
@@ -358,11 +365,16 @@
               <div class="bg-zinc-900 border border-white/10 p-8 rounded-2xl">
                  <div class="flex flex-wrap items-center gap-4 mb-6">
                    <span class="px-4 py-1.5 bg-[#FF5F1F]/20 text-[#FF5F1F] text-[10px] font-bold uppercase tracking-widest rounded-full">Active Development</span>
-                   <span class="text-[10px] font-bold uppercase tracking-widest text-[#a1a1aa]">Version: 0.16.80-dev</span>
+                   <span class="text-[10px] font-bold uppercase tracking-widest text-[#a1a1aa]">Beta version: 0.16.104 &middot; December 3, 2026</span>
                  </div>
                  <p class="text-lg md:text-xl leading-relaxed font-light text-[#d4d4d8]">
-                   Building a next-generation local-first creative operating system for AI-generated media, prompts, workflows, and knowledge management.
+                   This update adds published beta release checks, ComfyUI connection removal, and improved preparation of Qwen reference images. Upgrades remain manual; removing the connection leaves ComfyUI and archived images intact.
                  </p>
+                 <div class="flex flex-wrap gap-x-6 gap-y-3 mt-6 text-sm font-bold">
+                   <a href="https://github.com/rontea/AIMANA-Asparagus/blob/beta/CHANGELOG.md" target="_blank" rel="noopener noreferrer" class="text-[#FF5F1F] hover:underline">Read the changelog &rarr;</a>
+                   <a href="https://github.com/rontea/AIMANA-Asparagus/blob/beta/docs/beta-updates.md" target="_blank" rel="noopener noreferrer" class="text-[#FF5F1F] hover:underline">Beta upgrade guide &rarr;</a>
+                   <a href="https://github.com/rontea/AIMANA-Asparagus/blob/beta/docs/installation.md" target="_blank" rel="noopener noreferrer" class="text-[#FF5F1F] hover:underline">Installation guide &rarr;</a>
+                 </div>
               </div>
            </div>
         </div>
